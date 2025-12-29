@@ -1,0 +1,2 @@
+Easy and powerful file handling in Python.
+Appending new line to the file.
